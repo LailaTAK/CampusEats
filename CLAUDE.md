@@ -49,3 +49,12 @@ Food-ordering app for a university campus. Four services behind an API gateway.
 - When I paste errors or test output, fix only what they show.
 - Every change starts from a Jira ticket in project CE.
 - Branch name: CE-<number>-short-slug. Commit prefix: "CE-<number>: ".
+
+## Naming
+- Jira branch names: `CE-<ticket number>-short-description` (e.g. `CE-3-setup-project`)
+- Commit messages start with the ticket key: `CE-3: Set up project structure`
+
+## Logging format
+- Log lines use the format: `[LEVEL] [module] message`
+- Allowed levels: DEBUG, INFO, WARN, ERROR
+- Never log passwords, tokens or personal data
